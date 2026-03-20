@@ -1,0 +1,36 @@
+{
+  "name": "express-typescript-backend-template",
+  "version": "1.0.0",
+  "main": "dist/server.js",
+  "scripts": {
+    "start": "ts-node src/server.ts",
+    "dev": "nodemon src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "./node_modules/.bin/tsc --noEmit"
+  },
+  "keywords": [
+    "express",
+    "typescript",
+    "template"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "Reusable Express + TypeScript backend template",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "http-status": "^2.1.0",
+    "mongoose": "^9.3.1",
+    "uuid": "^11.1.0",
+    "winston": "^3.17.0",
+    "winston-daily-rotate-file": "^5.0.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.14.0",
+    "nodemon": "^3.1.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}
